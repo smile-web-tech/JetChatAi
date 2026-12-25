@@ -24,9 +24,8 @@ A modern, native Android application designed to provide an intelligent and flui
 | **Language** | Kotlin |
 | **UI Framework** | Jetpack Compose |
 | **Architecture** | MVVM (Model-View-ViewModel) |
-| **Asynchronous** | Kotlin Coroutines & Flow |
-| **Dependency Injection** | Hilt |
-| **Networking** | Retrofit / OkHttp |
+| **Asynchronous** | Kotlin Coroutines |
+| **Networking** | Ktor |
 | **Local Database** | Room (Planned) |
 
 ---
@@ -36,10 +35,9 @@ A modern, native Android application designed to provide an intelligent and flui
 - [x] **Phase 1:** Project initialization and folder structure.
 - [x] **Phase 2:** UI Design (Intro Screens, Login, and Chat Interface).
 - [x] **Phase 3:** Firebase Authentication & User Data Sync.
-- [x] **Phase 4:** Integration with AI Model API (Gemini/OpenAI).
-- [x] **Phase 5:** Using RAG and prompt Engineering to train my own AI.
-- [ ] **Phase 6:** Local chat history and offline mode.
-- [ ] **Phase 7:** Voice-to-text and multi-modal support.
+- [x] **Phase 4:** Integration with LLaMA 3.1 through the Groq API.
+- [ ] **Phase 5:** Local chat history and offline mode.
+- [ ] **Phase 6:** Voice-to-text and multi-modal support.
 
 ---
 
@@ -49,4 +47,5 @@ Since this is an Android Studio project, follow these steps to get it running lo
 
 1. **Clone the repo:**
    ```bash
-   git clone [https://github.com/smile-web-tech/JetChatAi.git](https://github.com/smile-web-tech/JetChatAi.git)
+   git clone https://github.com/smile-web-tech/JetChatAi.git
+   ```
